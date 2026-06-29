@@ -1,0 +1,14 @@
+node_modules
+.env
+
+# Local runtime state (logs, tunnel output, temp setup server)
+.run/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor cruft
+.DS_Store
+.idea
+.vscode

@@ -1,0 +1,27 @@
+{
+  "name": "pr-validator",
+  "version": "1.0.0",
+  "description": "A GitHub App that acts as a required status check on pull requests, validating against Jira, CircleCI, and custom business rules via the GitHub Checks API.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "github-app",
+    "checks-api",
+    "webhook",
+    "pull-request",
+    "status-check"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/app": "^15.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
